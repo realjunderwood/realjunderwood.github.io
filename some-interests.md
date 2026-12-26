@@ -15,7 +15,7 @@ permalink: /inspirations/
 - **Eustace Tilley**
 - **The Kitchen Debate**
 - **Language, languages & linguistics**
-- **London 2012 Summer Olympics Opening Ceremony**
+- [**London 2012 Summer Olympics Opening Ceremony**](https://www.youtube.com/watch?v=4As0e4de-rI)
 - **MC Escher**
 - **Millenarianism**
 - **Mormon Cosmology**
