@@ -29,5 +29,5 @@ permalink: /interests/
 - **The suffix *-work*** — handiwork, wickerwork, brushwork, leatherwork, metalwork, & so on
 - **Weathervanes**
 - **The Whole Earth Catalog**
-- **Whalesong**
+- [**Whalesong**](<https://en.wikipedia.org/wiki/Songs_of_the_Humpback_Whale_(album)>)
 - **Wikipedia**
