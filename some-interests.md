@@ -11,7 +11,6 @@ permalink: /interests/
 - [**Cinema Verité**](https://www.youtube.com/watch?v=INkb6QYCbC4)
 - **Coins**
 - **Devonian and Carboniferous plants**
-- **Emerson's "Transparent Eyeball"**
 - **Eusocial insects**
 - **Eustace Tilley**
 - **The Kitchen Debate**
