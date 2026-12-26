@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Some inspirations
-permalink: /interests/
+permalink: /inspirations/
 ---
 
 - [**Anglish**](https://www.ling.upenn.edu/~beatrice/110/docs/uncleftish-beholding.html)
