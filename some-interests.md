@@ -14,20 +14,20 @@ permalink: /interests/
 - **Emerson's "Transparent Eyeball"**
 - **Eusocial insects**
 - **Eustace Tilley**
-- [**The Kitchen Debate**](https://en.wikipedia.org/wiki/Kitchen_Debate)
+- **The Kitchen Debate**
 - **Language, languages & linguistics**
 - **London 2012 Summer Olympics Opening Ceremony**
 - **MC Escher**
-- [**Millenarianism**](https://en.wikipedia.org/wiki/Millenarianism)
-- [**Mormon Cosmology**](https://en.wikipedia.org/wiki/Mormon_cosmology)
+- **Millenarianism**
+- **Mormon Cosmology**
 - **The Overview effect**
 - **The Replication Crisis**
 - **Samizdat**
-- [**Strange loops**](https://en.wikipedia.org/wiki/Strange_loop)
-- [**Stylites**](https://en.wikipedia.org/wiki/Stylite)
+- **Strange loops**
+- **Stylites**
 - **The suffix *-ware*** — kitchenware, hardware, wetware, & so on
 - **The suffix *-work*** — handiwork, wickerwork, brushwork, leatherwork, metalwork, & so on
 - **Weathervanes**
 - **The Whole Earth Catalog**
-- [**Whalesong**](<https://en.wikipedia.org/wiki/Songs_of_the_Humpback_Whale_(album)>)
+- **Whalesong**
 - **Wikipedia**
