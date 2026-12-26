@@ -1,0 +1,368 @@
+---
+layout: default
+title: James Underwood
+---
+
+<style>
+  a {
+    background: #f0f0f0;
+    padding: 1px 3px;
+    margin: -1px -3px;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+
+  a:hover,
+  .links a:hover,
+  .stream-table a:hover {
+    background: #0000ff;
+    color: #fff;
+  }
+
+  .site-header {
+    font-size: 13px;
+    letter-spacing: 1px;
+    color: #000;
+    margin-bottom: 32px;
+  }
+
+  .links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .links a {
+    font-size: 14px;
+    text-decoration: none;
+    color: #000;
+  }
+
+  .email-cycle {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 32px;
+    font-size: 14px;
+    color: #000;
+  }
+
+  .email-cycle #email-cycle-word {
+    display: inline-block;
+    width: 90px;
+    margin-left: 4px;
+    overflow: visible;
+    white-space: nowrap;
+    text-align: left;
+  }
+
+  .email-address {
+    margin-top: 6px;
+    font-size: 14px;
+    color: #000;
+  }
+
+  .hero-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+  }
+
+  .home-video-wrap {
+    width: 180px;
+    max-width: 40vw;
+    aspect-ratio: 806 / 1240.8;
+    overflow: hidden;
+    border: 1px solid #000;
+    flex-shrink: 0;
+  }
+
+  .home-video-wrap video {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .stream-section {
+    width: 100%;
+    max-width: 640px;
+    margin: 48px auto 0;
+  }
+
+  .stream-title {
+    display: flex;
+    justify-content: center;
+    line-height: 1;
+    margin: 0 0 20px;
+  }
+
+  .stream-title span {
+    display: inline-block;
+    font-size: 22px;
+    font-weight: bold;
+    color: #000;
+  }
+
+  .stream-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "microblog longform"
+      "audio video";
+    column-gap: 0;
+    row-gap: 32px;
+    text-align: left;
+  }
+
+  .stream-block {
+    min-width: 0;
+  }
+
+  .stream-block-microblog,
+  .stream-block-audio {
+    padding-right: 24px;
+  }
+
+  .stream-block-microblog { grid-area: microblog; }
+  .stream-block-audio { grid-area: audio; }
+
+  .stream-block-longform,
+  .stream-block-video {
+    padding-left: 24px;
+    border-left: 1px solid #000;
+  }
+
+  .stream-block-longform { grid-area: longform; }
+  .stream-block-video { grid-area: video; }
+
+  @media (max-width: 700px) {
+    .stream-columns {
+      grid-template-columns: 1fr;
+      grid-template-areas:
+        "microblog"
+        "audio"
+        "longform"
+        "video";
+      column-gap: 0;
+    }
+
+    .stream-block-microblog,
+    .stream-block-audio {
+      padding-right: 0;
+    }
+
+    .stream-block-longform,
+    .stream-block-video {
+      padding-left: 0;
+      border-left: none;
+    }
+  }
+
+  .stream-block h3 {
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: lowercase;
+    color: #000;
+    margin: 0 0 10px;
+    font-weight: normal;
+  }
+
+  .stream-table {
+    border-collapse: collapse;
+    width: 100%;
+  }
+
+  /* Every row is exactly two lines tall so rows line up across columns.
+     Titles are clamped to two lines; one-line titles sit centered. */
+  .stream-table td {
+    padding: 0 10px;
+    height: calc(2 * 12px * 1.2 + 6px);
+    font-size: 12px;
+    line-height: 1.2;
+    text-align: left;
+    vertical-align: middle;
+  }
+
+  .stream-table tr + tr td {
+    border-top: 1px solid #000;
+  }
+
+  .stream-table .stream-title-cell {
+    text-align: right;
+    letter-spacing: -0.3px;
+  }
+
+  .stream-clamp {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+    /* room for the link highlight's 3px overhang, which overflow would clip */
+    padding: 1px 3px;
+    margin: -1px -3px;
+  }
+
+  .stream-table .stream-date {
+    color: #000;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .stream-table a {
+    color: #000;
+    text-decoration: none;
+    font-size: 12px;
+  }
+</style>
+
+<div class="hero-row">
+  <div class="home-video-wrap">
+    <video
+      src="{{ '/assets/videos/cycle.mp4' | relative_url }}"
+      autoplay
+      loop
+      muted
+      playsinline
+    ></video>
+  </div>
+
+  <div class="hero-text">
+    <div class="site-header">
+      <h1>Welcome!</h1>
+      <p>
+        I'm a senior at Dartmouth College studying computer science and philosophy.
+      </p>
+      <p>
+        This is my personal website.
+      </p>
+    </div>
+
+    <div class="links">
+      <a href="{{ '/projects/' | relative_url }}">recent work</a>
+      <a href="{{ '/interests/' | relative_url }}">some inspirations</a>
+    </div>
+
+    <div class="email-cycle">email me<span id="email-cycle-word"></span></div>
+    <div class="email-address" id="email-address" data-rot13="wphaqrejbbq [ng] cebgbaznvy [qbg] pbz"></div>
+  </div>
+</div>
+
+<div class="stream-section">
+  <h2 class="stream-title">
+    <span>s</span><span>t</span><span>r</span><span>e</span><span>a</span><span>m</span>
+  </h2>
+
+  {% assign items = site.stream | sort: "date" | reverse %}
+  {% assign microblog_items = "" | split: "" %}
+  {% assign longform_items = "" | split: "" %}
+  {% assign audio_items = "" | split: "" %}
+  {% assign video_items = "" | split: "" %}
+  {% for item in items %}
+    {% if item.tags contains "longform" %}
+      {% assign longform_items = longform_items | push: item %}
+    {% elsif item.tags contains "audio" %}
+      {% assign audio_items = audio_items | push: item %}
+    {% elsif item.tags contains "video" %}
+      {% assign video_items = video_items | push: item %}
+    {% else %}
+      {% assign microblog_items = microblog_items | push: item %}
+    {% endif %}
+  {% endfor %}
+
+  <div class="stream-columns">
+    <div class="stream-block stream-block-microblog">
+      <h3>microblog</h3>
+      <table class="stream-table">
+        {% for item in microblog_items %}
+        <tr>
+          {% if item.external_url %}
+          <td class="stream-title-cell"><div class="stream-clamp"><a href="{{ item.external_url }}" target="_blank" rel="noopener">{{ item.title }}</a></div></td>
+          {% else %}
+          <td class="stream-title-cell"><div class="stream-clamp"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></div></td>
+          {% endif %}
+          <td class="stream-date">{{ item.date | date: "%B %-d, %Y" }}</td>
+        </tr>
+        {% endfor %}
+      </table>
+    </div>
+
+    <div class="stream-block stream-block-longform">
+      <h3>longform</h3>
+      <table class="stream-table">
+        {% for item in longform_items %}
+        <tr>
+          {% if item.external_url %}
+          <td class="stream-title-cell"><div class="stream-clamp"><a href="{{ item.external_url }}" target="_blank" rel="noopener">{{ item.title }}</a></div></td>
+          {% else %}
+          <td class="stream-title-cell"><div class="stream-clamp"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></div></td>
+          {% endif %}
+          <td class="stream-date">{{ item.date | date: "%B %-d, %Y" }}</td>
+        </tr>
+        {% endfor %}
+      </table>
+    </div>
+
+    <div class="stream-block stream-block-audio">
+      <h3>audio</h3>
+      <table class="stream-table">
+        {% for item in audio_items %}
+        <tr>
+          {% if item.external_url %}
+          <td class="stream-title-cell"><div class="stream-clamp"><a href="{{ item.external_url }}" target="_blank" rel="noopener">{{ item.title }}</a></div></td>
+          {% else %}
+          <td class="stream-title-cell"><div class="stream-clamp"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></div></td>
+          {% endif %}
+          <td class="stream-date">{{ item.date | date: "%B %-d, %Y" }}</td>
+        </tr>
+        {% endfor %}
+      </table>
+    </div>
+
+    <div class="stream-block stream-block-video">
+      <h3>video</h3>
+      <table class="stream-table">
+        {% for item in video_items %}
+        <tr>
+          {% if item.external_url %}
+          <td class="stream-title-cell"><div class="stream-clamp"><a href="{{ item.external_url }}" target="_blank" rel="noopener">{{ item.title }}</a></div></td>
+          {% else %}
+          <td class="stream-title-cell"><div class="stream-clamp"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></div></td>
+          {% endif %}
+          <td class="stream-date">{{ item.date | date: "%B %-d, %Y" }}</td>
+        </tr>
+        {% endfor %}
+      </table>
+    </div>
+  </div>
+</div>
+
+<script>
+  fetch('{{ '/email.json' | relative_url }}')
+      .then(function (res) { return res.json(); })
+      .then(function (data) {
+          var words = data.emailmearray;
+          for (var j = words.length - 1; j > 0; j--) {
+              var k = Math.floor(Math.random() * (j + 1));
+              var tmp = words[j];
+              words[j] = words[k];
+              words[k] = tmp;
+          }
+          var word = document.getElementById('email-cycle-word');
+          var i = 0;
+          word.innerHTML = words[i];
+          setInterval(function () {
+              i = (i + 1) % words.length;
+              word.innerHTML = words[i];
+          }, 1000);
+      });
+
+  (function () {
+      var el = document.getElementById('email-address');
+      var encoded = el.getAttribute('data-rot13');
+      el.textContent = encoded.replace(/[a-zA-Z]/g, function (c) {
+          var base = c <= 'Z' ? 65 : 97;
+          return String.fromCharCode((c.charCodeAt(0) - base + 13) % 26 + base);
+      });
+  })();
+</script>

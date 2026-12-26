@@ -1,0 +1,19 @@
+title: stream
+
+collections:
+  stream:
+    output: true
+    permalink: /stream/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: stream
+    values:
+      layout: page
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - README.md

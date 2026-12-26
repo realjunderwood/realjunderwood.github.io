@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title | default: site.title }}</title>
+{% if page.external_url %}
+<meta http-equiv="refresh" content="0; url={{ page.external_url }}">
+<link rel="canonical" href="{{ page.external_url }}">
+{% endif %}
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    font-family: Helvetica, Arial, sans-serif;
+  }
+
+  body {
+    background: #fff;
+    color: #111;
+    min-height: 100vh;
+  }
+
+  main {
+    max-width: 640px;
+    margin: 40px auto;
+    padding: 60px 20px 100px;
+    box-sizing: border-box;
+    background: #fff;
+    border: 1px solid #000;
+  }
+
+  .back {
+    display: inline-block;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    color: #666;
+    text-decoration: none;
+    margin-bottom: 40px;
+  }
+
+  .entry-date {
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    color: #666;
+    margin: -20px 0 12px;
+  }
+
+  .entry-tags {
+    margin: -8px 0 20px;
+  }
+
+  .entry-tags .tag {
+    display: inline-block;
+    font-size: 11px;
+    letter-spacing: 0.3px;
+    color: #666;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    padding: 2px 6px;
+    margin-right: 6px;
+  }
+
+  main h1 {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0 0 32px;
+    line-height: 1.2;
+  }
+
+  main h2 { font-size: 20px; margin: 32px 0 12px; }
+
+  main p, main li {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  main ul, main ol { padding-left: 20px; }
+
+  main a { color: #000; text-decoration: none; }
+  main a:visited { color: #000; }
+
+  a {
+    background: #f0f0f0;
+    padding: 1px 3px;
+    margin: -1px -3px;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+
+  a:hover,
+  main a:visited:hover {
+    background: #0000ff;
+    color: #fff;
+  }
+
+  main img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 16px 0;
+  }
+
+  main blockquote {
+    margin: 16px 0;
+    padding-left: 16px;
+    border-left: 3px solid #ddd;
+    color: #444;
+  }
+
+  main code {
+    background: #f4f4f4;
+    padding: 2px 5px;
+    font-size: 0.9em;
+  }
+
+  main pre {
+    background: #f4f4f4;
+    padding: 12px 14px;
+    overflow-x: auto;
+  }
+  main pre code { background: none; padding: 0; }
+
+  ::selection {
+    background: #fffb00;
+    color: #000;
+  }
+
+  @media (max-width: 700px) {
+    main { padding: 40px 20px 80px; }
+  }
+</style>
+</head>
+<body>
+
+<main>
+  <a class="back" href="{{ '/' | relative_url }}">&larr; home</a>
+  <h1>{{ page.title }}</h1>
+  {% if page.date %}<div class="entry-date">{{ page.date | date: "%B %-d, %Y" }}</div>{% endif %}
+  {% if page.tags %}
+  <div class="entry-tags">
+    {% for t in page.tags %}<span class="tag">{{ t }}</span>{% endfor %}
+  </div>
+  {% endif %}
+  {% if page.external_url %}
+  <p>Redirecting to <a href="{{ page.external_url }}">{{ page.external_url }}</a>&hellip;</p>
+  {% else %}
+  {{ content }}
+  {% endif %}
+</main>
+
+</body>
+</html>
