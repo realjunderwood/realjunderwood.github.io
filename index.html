@@ -209,9 +209,9 @@ title: James Underwood
     -webkit-line-clamp: 2;
     line-clamp: 2;
     overflow: hidden;
-    /* room for the link highlight's 3px overhang, which overflow would clip */
-    padding: 1px 3px;
-    margin: -1px -3px;
+    /* room for the link highlight's 1px overhang, which overflow would clip */
+    padding: 1px 0;
+    margin: -1px 0;
   }
 
   .stream-table .stream-date {
@@ -224,6 +224,21 @@ title: James Underwood
     color: #000;
     text-decoration: none;
     font-size: 12px;
+    padding: 1px 0;
+    margin: -1px 0;
+  }
+
+  /* Stacked: equal columns, so rows line up from section to section. */
+  @media (max-width: 700px) {
+    .stream-table {
+      table-layout: fixed;
+    }
+
+    .stream-clamp {
+      -webkit-line-clamp: none;
+      line-clamp: none;
+      margin: 2px 0;
+    }
   }
 </style>
 
